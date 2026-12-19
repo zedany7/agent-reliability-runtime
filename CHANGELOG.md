@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 — unreleased (R1: runner stability)
+## 0.2.0 — 2026-12-19 (R1: runner stability)
 
 - **No command can hang a run** (`src/procs.js`):
   - every bash and test command runs in its own process group;
@@ -27,7 +27,7 @@
 - **Pricing:** cache reads are priced at the published cache-read price (before: 0.1× input, a private plan-meter calibration that over-stated the cost of the newest models).
 - **Breaking:** none for the CLI. The bash tool's environment no longer inherits arbitrary parent variables.
 
-## 0.1.0 — unreleased
+## 0.1.0 — not released separately (included in 0.2.0)
 
 - First public cut of the runtime, taken from an in-house runner:
   - `src/api-mode.js`: the agent loop on the Anthropic API (tools, macOS sandbox, checkpoints, approvals, budget, prompt caching);
