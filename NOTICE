@@ -1,0 +1,7 @@
+Agent Reliability Runtime
+Copyright 2026 The Agent Reliability Runtime authors
+
+This product includes software developed as part of a private agent runner and
+released here under the Apache License, Version 2.0.
+
+Dependency: @anthropic-ai/sdk (Apache-2.0), installed from npm, not vendored.

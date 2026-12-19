@@ -1,0 +1,14 @@
+{
+  "name": "agent-reliability-runtime",
+  "version": "0.2.0",
+  "description": "A small Node.js runtime that runs an LLM coding agent unattended and safely: sandboxed tools, budgets, checkpoints, approvals, process-group cleanup and an independent watchdog.",
+  "license": "Apache-2.0",
+  "main": "src/api-mode.js",
+  "bin": { "arr-engine": "src/api-mode.js", "arr-path-guard": "src/path-guard.js", "arr-watchdog": "src/watchdog.js" },
+  "files": ["src/", "LICENSE", "NOTICE", "README.md"],
+  "engines": { "node": ">=20" },
+  "os": ["darwin"],
+  "scripts": { "test": "node test/test.js" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.20.0" },
+  "keywords": ["ai-agents", "llm", "anthropic", "claude", "agent-runtime", "sandbox", "watchdog", "reliability", "process-management", "nodejs"]
+}
